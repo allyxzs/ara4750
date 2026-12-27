@@ -1,0 +1,10 @@
+name: ara4750
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Puppet Theatre Planner — Local puppet theatre planner with goals, tasks, deadlines and on-device reminders (ARA 4750, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4750:
+    main: src/main.cr
